@@ -1,0 +1,253 @@
+[
+    {
+        "ticket_text": "I need to cancel my order 49210 immediately please",
+        "predicted_intent": "cancel_order",
+        "predicted_category": "ORDER",
+        "target_department": "Order Fulfillment Desk",
+        "confidence": 0.9823,
+        "confidence_percent": "98.23%",
+        "features": [
+            {
+                "word": "cancel",
+                "weight": 0.8795
+            },
+            {
+                "word": "order",
+                "weight": 0.0286
+            },
+            {
+                "word": "49210",
+                "weight": 0.0228
+            },
+            {
+                "word": "immediately",
+                "weight": 0.0172
+            },
+            {
+                "word": "please",
+                "weight": 0.0092
+            },
+            {
+                "word": "need",
+                "weight": 0.0078
+            }
+        ],
+        "positive_features": [
+            {
+                "word": "cancel",
+                "weight": 0.8795
+            },
+            {
+                "word": "order",
+                "weight": 0.0286
+            },
+            {
+                "word": "49210",
+                "weight": 0.0228
+            },
+            {
+                "word": "immediately",
+                "weight": 0.0172
+            },
+            {
+                "word": "please",
+                "weight": 0.0092
+            },
+            {
+                "word": "need",
+                "weight": 0.0078
+            }
+        ],
+        "negative_features": [],
+        "academic_limitations": "LIME provides local surrogate feature attributions based on random perturbations. Highlighted words show statistical correlation with the predicted intent within a local neighborhood; they do NOT prove causal reasoning or internal model cognition."
+    },
+    {
+        "ticket_text": "Could you send me an itemized invoice for my last purchase?",
+        "predicted_intent": "get_invoice",
+        "predicted_category": "INVOICE",
+        "target_department": "Billing & Invoicing Team",
+        "confidence": 0.9686,
+        "confidence_percent": "96.86%",
+        "features": [
+            {
+                "word": "send",
+                "weight": 0.6014
+            },
+            {
+                "word": "invoice",
+                "weight": 0.4998
+            },
+            {
+                "word": "me",
+                "weight": 0.0893
+            },
+            {
+                "word": "Could",
+                "weight": -0.0862
+            },
+            {
+                "word": "purchase",
+                "weight": -0.061
+            },
+            {
+                "word": "last",
+                "weight": 0.0425
+            }
+        ],
+        "positive_features": [
+            {
+                "word": "send",
+                "weight": 0.6014
+            },
+            {
+                "word": "invoice",
+                "weight": 0.4998
+            },
+            {
+                "word": "me",
+                "weight": 0.0893
+            },
+            {
+                "word": "last",
+                "weight": 0.0425
+            }
+        ],
+        "negative_features": [
+            {
+                "word": "Could",
+                "weight": -0.0862
+            },
+            {
+                "word": "purchase",
+                "weight": -0.061
+            }
+        ],
+        "academic_limitations": "LIME provides local surrogate feature attributions based on random perturbations. Highlighted words show statistical correlation with the predicted intent within a local neighborhood; they do NOT prove causal reasoning or internal model cognition."
+    },
+    {
+        "ticket_text": "I would like to return the damaged shoes and get a refund to my credit card",
+        "predicted_intent": "recover_password",
+        "predicted_category": "ACCOUNT",
+        "target_department": "Account Security & Identity Management",
+        "confidence": 0.6182,
+        "confidence_percent": "61.82%",
+        "features": [
+            {
+                "word": "refund",
+                "weight": -0.4643
+            },
+            {
+                "word": "damaged",
+                "weight": 0.3061
+            },
+            {
+                "word": "card",
+                "weight": 0.2305
+            },
+            {
+                "word": "shoes",
+                "weight": 0.1404
+            },
+            {
+                "word": "return",
+                "weight": 0.1311
+            },
+            {
+                "word": "the",
+                "weight": 0.0815
+            }
+        ],
+        "positive_features": [
+            {
+                "word": "damaged",
+                "weight": 0.3061
+            },
+            {
+                "word": "card",
+                "weight": 0.2305
+            },
+            {
+                "word": "shoes",
+                "weight": 0.1404
+            },
+            {
+                "word": "return",
+                "weight": 0.1311
+            },
+            {
+                "word": "the",
+                "weight": 0.0815
+            }
+        ],
+        "negative_features": [
+            {
+                "word": "refund",
+                "weight": -0.4643
+            }
+        ],
+        "academic_limitations": "LIME provides local surrogate feature attributions based on random perturbations. Highlighted words show statistical correlation with the predicted intent within a local neighborhood; they do NOT prove causal reasoning or internal model cognition."
+    },
+    {
+        "ticket_text": "My password is forgotten and I cannot login to my account",
+        "predicted_intent": "recover_password",
+        "predicted_category": "ACCOUNT",
+        "target_department": "Account Security & Identity Management",
+        "confidence": 0.939,
+        "confidence_percent": "93.90%",
+        "features": [
+            {
+                "word": "password",
+                "weight": 0.9115
+            },
+            {
+                "word": "login",
+                "weight": -0.02
+            },
+            {
+                "word": "forgotten",
+                "weight": 0.0155
+            },
+            {
+                "word": "to",
+                "weight": -0.0153
+            },
+            {
+                "word": "is",
+                "weight": -0.0102
+            },
+            {
+                "word": "cannot",
+                "weight": -0.0098
+            }
+        ],
+        "positive_features": [
+            {
+                "word": "password",
+                "weight": 0.9115
+            },
+            {
+                "word": "forgotten",
+                "weight": 0.0155
+            }
+        ],
+        "negative_features": [
+            {
+                "word": "login",
+                "weight": -0.02
+            },
+            {
+                "word": "to",
+                "weight": -0.0153
+            },
+            {
+                "word": "is",
+                "weight": -0.0102
+            },
+            {
+                "word": "cannot",
+                "weight": -0.0098
+            }
+        ],
+        "academic_limitations": "LIME provides local surrogate feature attributions based on random perturbations. Highlighted words show statistical correlation with the predicted intent within a local neighborhood; they do NOT prove causal reasoning or internal model cognition."
+    }
+]

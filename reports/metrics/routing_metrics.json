@@ -1,0 +1,128 @@
+{
+    "validation_tuning": {
+        "optimal_threshold": 0.5,
+        "selection_criterion": "Lowest threshold with validation error rate <= 0.5%",
+        "validation_samples": 3695
+    },
+    "held_out_test_results": {
+        "threshold_applied": 0.5,
+        "total_test_tickets": 3696,
+        "automatically_routed_tickets": 3694,
+        "human_review_tickets": 2,
+        "coverage_percentage": 99.94588744588745,
+        "human_escalation_percentage": 0.05411255411255089,
+        "accuracy_on_routed_tickets": 99.7022198159177,
+        "error_rate_on_routed_tickets": 0.2977801840822969,
+        "expected_calibration_error_ece": 0.007122086498128379
+    },
+    "sample_demonstrations": [
+        {
+            "ticket_text": "I would like to cancel my order 84930 right away",
+            "predicted_intent": "cancel_order",
+            "predicted_category": "ORDER",
+            "confidence": 0.9807,
+            "confidence_percent": "98.07%",
+            "threshold_applied": 0.75,
+            "status": "AUTOMATICALLY_ROUTED",
+            "routing_decision": "AUTO_ASSIGN",
+            "recommended_department": "Order Fulfillment Desk",
+            "suggested_target_department": "Order Fulfillment Desk",
+            "top3_candidates": [
+                {
+                    "intent": "cancel_order",
+                    "confidence": 98.07
+                },
+                {
+                    "intent": "change_order",
+                    "confidence": 0.44
+                },
+                {
+                    "intent": "get_invoice",
+                    "confidence": 0.25
+                }
+            ],
+            "reason": "Confidence (98.1%) meets threshold (75.0%)."
+        },
+        {
+            "ticket_text": "Could you please explain why my invoice total has an extra tax charge?",
+            "predicted_intent": "track_refund",
+            "predicted_category": "REFUND",
+            "confidence": 0.6855,
+            "confidence_percent": "68.55%",
+            "threshold_applied": 0.75,
+            "status": "HUMAN_REVIEW_REQUIRED",
+            "routing_decision": "ESCALATE",
+            "recommended_department": "Tier-1 Human Review / Escalation Queue",
+            "suggested_target_department": "Returns & Refunds Team",
+            "top3_candidates": [
+                {
+                    "intent": "track_refund",
+                    "confidence": 68.55
+                },
+                {
+                    "intent": "check_cancellation_fee",
+                    "confidence": 22.71
+                },
+                {
+                    "intent": "check_refund_policy",
+                    "confidence": 2.23
+                }
+            ],
+            "reason": "Confidence (68.5%) is below threshold (75.0%). Ticket queued for human specialist validation."
+        },
+        {
+            "ticket_text": "Where is my package? The tracking number says delivered but it is not here",
+            "predicted_intent": "set_up_shipping_address",
+            "predicted_category": "SHIPPING",
+            "confidence": 0.4979,
+            "confidence_percent": "49.79%",
+            "threshold_applied": 0.75,
+            "status": "HUMAN_REVIEW_REQUIRED",
+            "routing_decision": "ESCALATE",
+            "recommended_department": "Tier-1 Human Review / Escalation Queue",
+            "suggested_target_department": "Logistics & Dispatch",
+            "top3_candidates": [
+                {
+                    "intent": "set_up_shipping_address",
+                    "confidence": 49.79
+                },
+                {
+                    "intent": "delivery_options",
+                    "confidence": 16.42
+                },
+                {
+                    "intent": "recover_password",
+                    "confidence": 6.82
+                }
+            ],
+            "reason": "Confidence (49.8%) is below threshold (75.0%). Ticket queued for human specialist validation."
+        },
+        {
+            "ticket_text": "hello i am quite confused about everything and i feel bad today",
+            "predicted_intent": "registration_problems",
+            "predicted_category": "ACCOUNT",
+            "confidence": 0.2285,
+            "confidence_percent": "22.85%",
+            "threshold_applied": 0.75,
+            "status": "HUMAN_REVIEW_REQUIRED",
+            "routing_decision": "ESCALATE",
+            "recommended_department": "Tier-1 Human Review / Escalation Queue",
+            "suggested_target_department": "Account Security & Identity Management",
+            "top3_candidates": [
+                {
+                    "intent": "registration_problems",
+                    "confidence": 22.85
+                },
+                {
+                    "intent": "contact_human_agent",
+                    "confidence": 15.89
+                },
+                {
+                    "intent": "delivery_period",
+                    "confidence": 13.37
+                }
+            ],
+            "reason": "Confidence (22.8%) is below threshold (75.0%). Ticket queued for human specialist validation."
+        }
+    ]
+}

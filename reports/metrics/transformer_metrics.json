@@ -1,0 +1,179 @@
+{
+    "model_name": "Fine-Tuned DistilBERT",
+    "sample_count": 3696,
+    "accuracy": 0.996482683982684,
+    "macro_precision": 0.9962148448786238,
+    "macro_recall": 0.996426185326322,
+    "macro_f1": 0.9962989145478923,
+    "weighted_f1": 0.9964801121066349,
+    "category_level_accuracy": 0.9986471861471862,
+    "multiclass_brier_score": 0.005415826570242643,
+    "avg_confidence": 0.9915492534637451,
+    "median_confidence": 0.9944108128547668,
+    "avg_latency_ms": 93.29148107792908,
+    "per_class": {
+        "cancel_order": {
+            "precision": 0.9866666666666667,
+            "recall": 1.0,
+            "f1": 0.9932885906040269,
+            "support": 74
+        },
+        "change_order": {
+            "precision": 1.0,
+            "recall": 0.9923076923076923,
+            "f1": 0.9961389961389961,
+            "support": 130
+        },
+        "change_shipping_address": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 146
+        },
+        "check_cancellation_fee": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 143
+        },
+        "check_invoice": {
+            "precision": 0.9785714285714285,
+            "recall": 0.9927536231884058,
+            "f1": 0.9856115107913669,
+            "support": 138
+        },
+        "check_payment_methods": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 150
+        },
+        "check_refund_policy": {
+            "precision": 0.9933774834437086,
+            "recall": 1.0,
+            "f1": 0.9966777408637874,
+            "support": 150
+        },
+        "complaint": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 150
+        },
+        "contact_customer_service": {
+            "precision": 0.9933774834437086,
+            "recall": 1.0,
+            "f1": 0.9966777408637874,
+            "support": 150
+        },
+        "contact_human_agent": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 150
+        },
+        "create_account": {
+            "precision": 1.0,
+            "recall": 0.9925373134328358,
+            "f1": 0.9962546816479401,
+            "support": 134
+        },
+        "delete_account": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 138
+        },
+        "delivery_options": {
+            "precision": 0.99,
+            "recall": 1.0,
+            "f1": 0.9949748743718593,
+            "support": 99
+        },
+        "delivery_period": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 150
+        },
+        "edit_account": {
+            "precision": 0.9830508474576272,
+            "recall": 1.0,
+            "f1": 0.9914529914529915,
+            "support": 116
+        },
+        "get_invoice": {
+            "precision": 0.9925373134328358,
+            "recall": 0.9779411764705882,
+            "f1": 0.9851851851851852,
+            "support": 136
+        },
+        "get_refund": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 137
+        },
+        "newsletter_subscription": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 150
+        },
+        "payment_issue": {
+            "precision": 1.0,
+            "recall": 0.98,
+            "f1": 0.98989898989899,
+            "support": 150
+        },
+        "place_order": {
+            "precision": 0.9933774834437086,
+            "recall": 1.0,
+            "f1": 0.9966777408637874,
+            "support": 150
+        },
+        "recover_password": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 149
+        },
+        "registration_problems": {
+            "precision": 0.9868421052631579,
+            "recall": 1.0,
+            "f1": 0.9933774834437086,
+            "support": 150
+        },
+        "review": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 150
+        },
+        "set_up_shipping_address": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 150
+        },
+        "switch_account": {
+            "precision": 1.0,
+            "recall": 0.9844961240310077,
+            "f1": 0.9921875,
+            "support": 129
+        },
+        "track_order": {
+            "precision": 1.0,
+            "recall": 0.9834710743801653,
+            "f1": 0.9916666666666667,
+            "support": 121
+        },
+        "track_refund": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 106
+        }
+    },
+    "device_used": "cpu"
+}

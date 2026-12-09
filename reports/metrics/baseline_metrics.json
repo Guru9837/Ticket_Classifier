@@ -1,0 +1,397 @@
+{
+    "model_name": "TF-IDF + Logistic Regression",
+    "training_time_seconds": 3.43,
+    "validation_metrics": {
+        "split": "validation",
+        "sample_count": 3695,
+        "accuracy": 0.993234100135318,
+        "macro_precision": 0.993261518423442,
+        "macro_recall": 0.9915860629638892,
+        "macro_f1": 0.9923050376203278,
+        "weighted_f1": 0.9932160716035635,
+        "category_level_accuracy": 0.9981055480378891,
+        "multiclass_brier_score": 0.027586012650767565,
+        "avg_confidence": 0.9153922787163115,
+        "median_confidence": 0.9581144172138191,
+        "avg_latency_ms": 0.03651430545543624,
+        "per_class": {
+            "cancel_order": {
+                "precision": 1.0,
+                "recall": 0.9054054054054054,
+                "f1": 0.950354609929078,
+                "support": 74
+            },
+            "change_order": {
+                "precision": 0.9481481481481482,
+                "recall": 0.9770992366412213,
+                "f1": 0.9624060150375939,
+                "support": 131
+            },
+            "change_shipping_address": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 146
+            },
+            "check_cancellation_fee": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 142
+            },
+            "check_invoice": {
+                "precision": 0.9857142857142858,
+                "recall": 1.0,
+                "f1": 0.9928057553956835,
+                "support": 138
+            },
+            "check_payment_methods": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 150
+            },
+            "check_refund_policy": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 149
+            },
+            "complaint": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 150
+            },
+            "contact_customer_service": {
+                "precision": 1.0,
+                "recall": 0.9933333333333333,
+                "f1": 0.9966555183946488,
+                "support": 150
+            },
+            "contact_human_agent": {
+                "precision": 0.9933333333333333,
+                "recall": 0.9933333333333333,
+                "f1": 0.9933333333333333,
+                "support": 150
+            },
+            "create_account": {
+                "precision": 0.9924242424242424,
+                "recall": 0.9776119402985075,
+                "f1": 0.9849624060150376,
+                "support": 134
+            },
+            "delete_account": {
+                "precision": 0.9716312056737588,
+                "recall": 1.0,
+                "f1": 0.9856115107913669,
+                "support": 137
+            },
+            "delivery_options": {
+                "precision": 0.99,
+                "recall": 1.0,
+                "f1": 0.9949748743718593,
+                "support": 99
+            },
+            "delivery_period": {
+                "precision": 0.9933774834437086,
+                "recall": 1.0,
+                "f1": 0.9966777408637874,
+                "support": 150
+            },
+            "edit_account": {
+                "precision": 0.9829059829059829,
+                "recall": 0.9829059829059829,
+                "f1": 0.9829059829059829,
+                "support": 117
+            },
+            "get_invoice": {
+                "precision": 1.0,
+                "recall": 0.9854014598540146,
+                "f1": 0.9926470588235294,
+                "support": 137
+            },
+            "get_refund": {
+                "precision": 1.0,
+                "recall": 0.9927536231884058,
+                "f1": 0.9963636363636363,
+                "support": 138
+            },
+            "newsletter_subscription": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 150
+            },
+            "payment_issue": {
+                "precision": 1.0,
+                "recall": 0.9933333333333333,
+                "f1": 0.9966555183946488,
+                "support": 150
+            },
+            "place_order": {
+                "precision": 0.9802631578947368,
+                "recall": 1.0,
+                "f1": 0.9900332225913622,
+                "support": 149
+            },
+            "recover_password": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 149
+            },
+            "registration_problems": {
+                "precision": 0.9802631578947368,
+                "recall": 0.9933333333333333,
+                "f1": 0.9867549668874173,
+                "support": 150
+            },
+            "review": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 149
+            },
+            "set_up_shipping_address": {
+                "precision": 1.0,
+                "recall": 0.9865771812080537,
+                "f1": 0.9932432432432432,
+                "support": 149
+            },
+            "switch_account": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 130
+            },
+            "track_order": {
+                "precision": 1.0,
+                "recall": 0.9917355371900827,
+                "f1": 0.995850622406639,
+                "support": 121
+            },
+            "track_refund": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 106
+            }
+        }
+    },
+    "test_metrics": {
+        "split": "test",
+        "sample_count": 3696,
+        "accuracy": 0.9889069264069265,
+        "macro_precision": 0.9892558160874783,
+        "macro_recall": 0.9882940342850965,
+        "macro_f1": 0.988631767166604,
+        "weighted_f1": 0.9889210759135872,
+        "category_level_accuracy": 0.9978354978354979,
+        "multiclass_brier_score": 0.03231750542412335,
+        "avg_confidence": 0.9107075592984334,
+        "median_confidence": 0.9566866574725208,
+        "avg_latency_ms": 0.037046286450836054,
+        "per_class": {
+            "cancel_order": {
+                "precision": 1.0,
+                "recall": 0.972972972972973,
+                "f1": 0.9863013698630136,
+                "support": 74
+            },
+            "change_order": {
+                "precision": 0.9541984732824428,
+                "recall": 0.9615384615384616,
+                "f1": 0.9578544061302682,
+                "support": 130
+            },
+            "change_shipping_address": {
+                "precision": 0.9931972789115646,
+                "recall": 1.0,
+                "f1": 0.9965870307167235,
+                "support": 146
+            },
+            "check_cancellation_fee": {
+                "precision": 0.9794520547945206,
+                "recall": 1.0,
+                "f1": 0.9896193771626297,
+                "support": 143
+            },
+            "check_invoice": {
+                "precision": 0.9383561643835616,
+                "recall": 0.9927536231884058,
+                "f1": 0.9647887323943662,
+                "support": 138
+            },
+            "check_payment_methods": {
+                "precision": 1.0,
+                "recall": 0.9933333333333333,
+                "f1": 0.9966555183946488,
+                "support": 150
+            },
+            "check_refund_policy": {
+                "precision": 1.0,
+                "recall": 0.9933333333333333,
+                "f1": 0.9966555183946488,
+                "support": 150
+            },
+            "complaint": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 150
+            },
+            "contact_customer_service": {
+                "precision": 1.0,
+                "recall": 0.98,
+                "f1": 0.98989898989899,
+                "support": 150
+            },
+            "contact_human_agent": {
+                "precision": 0.9803921568627451,
+                "recall": 1.0,
+                "f1": 0.9900990099009901,
+                "support": 150
+            },
+            "create_account": {
+                "precision": 1.0,
+                "recall": 0.9626865671641791,
+                "f1": 0.9809885931558935,
+                "support": 134
+            },
+            "delete_account": {
+                "precision": 0.9448275862068966,
+                "recall": 0.9927536231884058,
+                "f1": 0.9681978798586572,
+                "support": 138
+            },
+            "delivery_options": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 99
+            },
+            "delivery_period": {
+                "precision": 0.9933774834437086,
+                "recall": 1.0,
+                "f1": 0.9966777408637874,
+                "support": 150
+            },
+            "edit_account": {
+                "precision": 0.9827586206896551,
+                "recall": 0.9827586206896551,
+                "f1": 0.9827586206896551,
+                "support": 116
+            },
+            "get_invoice": {
+                "precision": 1.0,
+                "recall": 0.9338235294117647,
+                "f1": 0.9657794676806084,
+                "support": 136
+            },
+            "get_refund": {
+                "precision": 1.0,
+                "recall": 0.9927007299270073,
+                "f1": 0.9963369963369964,
+                "support": 137
+            },
+            "newsletter_subscription": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 150
+            },
+            "payment_issue": {
+                "precision": 1.0,
+                "recall": 0.98,
+                "f1": 0.98989898989899,
+                "support": 150
+            },
+            "place_order": {
+                "precision": 0.9738562091503268,
+                "recall": 0.9933333333333333,
+                "f1": 0.9834983498349835,
+                "support": 150
+            },
+            "recover_password": {
+                "precision": 0.9933333333333333,
+                "recall": 1.0,
+                "f1": 0.9966555183946488,
+                "support": 149
+            },
+            "registration_problems": {
+                "precision": 0.9933774834437086,
+                "recall": 1.0,
+                "f1": 0.9966777408637874,
+                "support": 150
+            },
+            "review": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 150
+            },
+            "set_up_shipping_address": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 150
+            },
+            "switch_account": {
+                "precision": 0.9921259842519685,
+                "recall": 0.9767441860465116,
+                "f1": 0.984375,
+                "support": 129
+            },
+            "track_order": {
+                "precision": 1.0,
+                "recall": 0.9752066115702479,
+                "f1": 0.9874476987447699,
+                "support": 121
+            },
+            "track_refund": {
+                "precision": 0.9906542056074766,
+                "recall": 1.0,
+                "f1": 0.9953051643192489,
+                "support": 106
+            }
+        }
+    },
+    "sample_top_features": {
+        "cancel_order": [
+            "cancel",
+            "order",
+            "order number",
+            "number",
+            "cancelling"
+        ],
+        "change_order": [
+            "order",
+            "order number",
+            "number",
+            "add",
+            "modify"
+        ],
+        "change_shipping_address": [
+            "address",
+            "update",
+            "the address",
+            "my address",
+            "modifying"
+        ],
+        "check_cancellation_fee": [
+            "termination",
+            "withdrawal",
+            "cancellation",
+            "the",
+            "charge"
+        ],
+        "check_invoice": [
+            "bill",
+            "invoice",
+            "00108",
+            "look",
+            "37777"
+        ]
+    }
+}

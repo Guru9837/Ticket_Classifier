@@ -1,0 +1,42 @@
+# ==============================================================================
+# SIMPLE PREDICTION SCRIPT (TF-IDF Baseline & Fine-Tuned Transformer)
+# ==============================================================================
+import warnings
+warnings.filterwarnings("ignore")
+
+import joblib
+import numpy as np
+import torch
+from transformers import AutoTokenizer, AutoModelForSequenceClassification
+
+# 1. HARDCODED 1-LINE INPUT
+text = "I would like to cancel my order please."
+print(f"Input Text: '{text}'\n")
+
+# 2. PREDICTION USING SAVED TF-IDF JOBLIB PIPELINE
+tfidf_pipeline = joblib.load("models/baseline/tfidf_logreg_pipeline.joblib")
+
+tfidf_pred = tfidf_pipeline.predict([text])[0]
+tfidf_probs = tfidf_pipeline.predict_proba([text])[0]
+tfidf_conf = np.max(tfidf_probs) * 100
+
+print("--- TF-IDF Model Result ---")
+print(f"Predicted Intent : {tfidf_pred}")
+print(f"Confidence Score : {tfidf_conf:.2f}%\n")
+
+# 3. PREDICTION USING SAVED TRANSFORMER MODEL
+tokenizer = AutoTokenizer.from_pretrained("models/transformer")
+transformer_model = AutoModelForSequenceClassification.from_pretrained("models/transformer")
+transformer_model.eval()
+
+inputs = tokenizer(text, return_tensors="pt", truncation=True)
+with torch.no_grad():
+    outputs = transformer_model(**inputs)
+    probs = torch.softmax(outputs.logits, dim=1)[0]
+    pred_idx = torch.argmax(probs).item()
+    transformer_pred = transformer_model.config.id2label[pred_idx]
+    transformer_conf = probs[pred_idx].item() * 100
+
+print("--- Transformer Model Result ---")
+print(f"Predicted Intent : {transformer_pred}")
+print(f"Confidence Score : {transformer_conf:.2f}%")
